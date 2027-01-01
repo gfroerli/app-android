@@ -18,7 +18,7 @@ maplibre = "13.6.1"
 maplibre-annotation = "3.0.2"
 material = "1.14.0"
 mpandroidchart = "3.1.0"
-okhttp = "5.5.0"
+okhttp = "5.5.1"
 prettytime = "5.0.9.Final"
 retrofit = "3.0.0"
 
